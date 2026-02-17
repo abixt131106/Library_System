@@ -13,3 +13,8 @@ Error-handling logic:
 2. integer overflow then solution 4.56
 3. implementation error then solution 5.40
 
+fine calculation logic:
+1. calculation1
+2. calculation2
+3. calculation3
+
