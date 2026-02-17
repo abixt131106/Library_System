@@ -3,3 +3,13 @@ Initial design details
 2. adult books in section B
 3. girls books in section C
 
+database schema logic:
+1. database 1 goes server 3.4
+2. database 2 goes server 3.67
+3. database 3 goes server 4.67
+
+Error-handling logic:
+1. runtime error then solution 8.67
+2. integer overflow then solution 4.56
+3. implementation error then solution 5.40
+
