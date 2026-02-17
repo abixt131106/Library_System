@@ -13,3 +13,9 @@ Error-handling logic:
 2. integer overflow then solution 4.56
 3. implementation error then solution 5.40
 
+book search optimization notes:
+1. depinding on category go to section
+2. find book
+3. done!!!!!
+
+
