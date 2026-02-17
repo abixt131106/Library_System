@@ -1,0 +1,5 @@
+Initial design details
+1. kids books in section A
+2. adult books in section B
+3. girls books in section C
+
